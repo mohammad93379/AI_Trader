@@ -1,0 +1,9 @@
+yfinance
+pandas
+ta
+numpy
+requests
+tensorflow
+scikit-learn
+joblib
+streamlit
